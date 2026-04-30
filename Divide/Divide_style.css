@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  /* 브라우저가 기본으로 주는 여백을 없앰 */
+}
+
+#background {
+  background-color: tomato;
+  /* 전체 배경색을 tomato 색으로 설정 */
+
+  width: 100vw;
+  /* 화면 가로 전체를 사용 */
+
+  height: 100vh;
+  /* 화면 세로 전체를 사용 */
+
+  display: flex;
+  /* 안에 있는 big-box를 정렬할 수 있게 flex 사용 */
+
+  justify-content: center;
+  /* 가로 방향 가운데 정렬 */
+
+  align-items: center;
+  /* 세로 방향 가운데 정렬 */
+}
+
+.big-box {
+  width: 200px;
+  /* 큰 박스 가로 크기 */
+
+  height: 200px;
+  /* 큰 박스 세로 크기 */
+
+  background-color: wheat;
+  /* 큰 박스 배경색 */
+
+  padding: 20px;
+  /* 박스 안쪽 여백 */
+
+  border: 2px solid black;
+  /* 검정색 실선 테두리 */
+
+  display: flex;
+  /* 안에 있는 작은 박스들을 정렬하기 위해 flex 사용 */
+
+  flex-direction: column;
+  /* 작은 박스들을 위에서 아래로 세로 배치 */
+
+  justify-content: space-between;
+  /* 위, 가운데, 아래 박스 사이 간격을 자동으로 벌림 */
+
+  align-items: center;
+  /* 작은 박스들을 가로 기준 가운데 정렬 */
+}
+
+.small-box {
+  width: 40px;
+  /* 작은 네모 가로 크기 */
+
+  height: 40px;
+  /* 작은 네모 세로 크기 */
+
+  background-color: teal;
+  /* 작은 네모 색상 */
+}
+
+.middle-box {
+  width: 150px;
+  /* 가운데 박스 가로 길이 */
+
+  height: 45px;
+  /* 가운데 박스 세로 길이 */
+
+  background-color: teal;
+  /* 가운데 박스 색상 */
+}
