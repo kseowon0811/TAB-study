@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<!-- HTML5 문서 선언 -->
+
+<html lang="ko">
+<!-- 한국어 문서 시작 -->
+
+<head>
+  <meta charset="UTF-8">
+  <!-- 한글 깨짐 방지 -->
+
+  <title>Playlist</title>
+  <!-- 브라우저 탭 제목 -->
+
+  <link rel="stylesheet" href="playlist_style.css">
+  <!-- CSS 파일 연결 -->
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang&display=swap" rel="stylesheet">
+</head>
+
+
+
+<body>
+  <!-- 화면에 보이는 부분 -->
+
+  <div id="playlist">
+    <!-- 플레이리스트 전체를 감싸는 가장 큰 박스 -->
+
+    <header>
+      <!-- 플레이리스트 맨 위 제목 영역 -->
+
+      <span class="close">×</span>
+      <!-- 닫기 버튼처럼 보이는 글자 -->
+
+      <h1>Playlist</h1>
+      <!-- 페이지 제목 -->
+    </header>
+
+    <div class="main-song">
+      <!-- 대표 노래 영역 -->
+
+      <div class="album-box">
+         <img src="main.jpg">
+      </div>
+      <!-- 앨범 사진처 박스 -->
+
+      <div class="song-title">
+        <!-- 대표 노래 제목과 가수명을 묶는 박스 -->
+
+        <h2>왕과<br>사는 남자</h2>
+        <!-- br은 줄바꿈, 왕과 사는 남자를 두 줄로 표시 -->
+
+        <p>by 김서원</p>
+        <!-- 플리 제작자 이름 -->
+      </div>
+    </div>
+
+    <div class="button-area">
+      <!-- 버튼 세 개를 묶는 영역 -->
+    <a href="https://youtube.com/playlist?list=PLMf_Aix5HSaEPcA9iiQ_t2zc3On-qt8wn&si=7tjA3Z1yvFpHwAeI" target="_blank">
+  <button class="play-button">🛶 PLAY</button>
+    </a>
+      <!-- 재생 버튼 -->
+
+      <button class="circle-button">🌺</button>
+      <!-- 궁 화살 버튼 -->
+
+      <button class="circle-button">＋</button>
+      <!-- 추가 버튼 -->
+    </div>
+
+    <div class="song-list">
+      <!-- 노래 목록 전체 영역 -->
+
+      <div class="song">
+        <!-- 노래 한 줄 -->
+
+        <div class="cover red"></div>
+        <!-- 빨간 앨범 커버 -->
+
+        <div>
+          <h3>Oh Little Girl</h3>
+          <!-- 노래 제목 -->
+
+          <p>박지훈</p>
+          <!-- 가수 이름 -->
+        </div>
+      </div>
+
+      <div class="song">
+        <div class="cover pink"></div>
+
+        <div>
+          <h3>징검다리</h3>
+          <p>백아</p>
+        </div>
+      </div>
+
+      <div class="song">
+        <div class="cover blue"></div>
+
+        <div>
+          <h3>상사화</h3>
+          <p>안예은</p>
+        </div>
+      </div>
+
+      <div class="song">
+        <div class="cover gray"></div>
+
+        <div>
+          <h3>꽃이 피고 지듯이</h3>
+          <p>조승우</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
